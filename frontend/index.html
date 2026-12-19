@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TFA Intelligence</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong><b>▥</b> TFA Intelligence</strong><span>Textile ERP &nbsp; / &nbsp; Demo data</span></header>
+<main><h1>Operations overview</h1>
+<section id="metrics"></section>
+<div class="reports">
+<article><h2>Inventory levels</h2><table><thead><tr><th>Product</th><th>On hand</th><th>Minimum</th><th>Shortfall</th></tr></thead><tbody id="items"></tbody></table></article>
+<article><h2>Purchases by vendor <small>PKR</small></h2><div id="vendors"></div></article></div>
+<article class="chat"><h2>Ask TFA <small id="mode">Report assistant</small></h2>
+<div id="prompts"><button>Low stock</button><button>Vendor spend</button><button>Stock value</button><button>Business overview</button></div>
+<p id="answer" aria-live="polite">Try asking “Kitna stock kam hai?”</p>
+<form><input required maxlength="400" aria-label="Question" placeholder="Ask about your inventory or purchases…"><button>Ask ↗</button></form></article>
+</main><script src="script.js"></script></body></html>

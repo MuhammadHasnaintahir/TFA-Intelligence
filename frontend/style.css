@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f7;color:#16333c;font:15px system-ui,sans-serif}
+header{background:#103641;color:white;display:flex;align-items:center;justify-content:space-between;padding:17px max(4%,(100% - 1120px)/2)}
+strong{font-size:20px}b{color:#5ae2c5;margin-right:7px}
+header span{color:#c2dedc;font-size:13px}
+main{width:92%;max-width:1120px;margin:26px auto}
+h1{letter-spacing:-1px;font-size:30px}
+section,.reports{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin-bottom:16px}
+.reports{grid-template-columns:1.4fr 1fr}
+article{background:white;border:1px solid #dce5e6;border-radius:15px;padding:20px;min-width:0;overflow:auto}
+section article{color:#546e75;font-size:14px}
+section strong{display:block;color:#143e48;font-size:25px;margin-top:6px}
+section article:first-child{background:#086e65;color:#dcfffa}
+section article:first-child strong{color:white}
+section article:nth-child(2) strong,em{color:#ba4e17}
+h2{font-size:18px;margin:0 0 14px}
+small{float:right;font-size:12px;color:#59767d;font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}
+td,th{padding:8px 3px;border-bottom:1px solid #edf0f1;white-space:nowrap}
+th{color:#58717b;font-weight:500;font-size:13px}
+td:first-child,th:first-child{text-align:left}
+em{background:#fff1e5;font-style:normal;padding:2px 8px;border-radius:6px}
+#vendors div{margin-top:21px;font-size:14px}
+#vendors span{float:right;font-weight:600}
+progress{display:block;width:100%;height:10px;border:0;margin-top:8px;accent-color:#078578}
+progress::-webkit-progress-bar{background:#eaf3f2;border-radius:6px}
+progress::-webkit-progress-value{background:#078578;border-radius:6px}
+button,input{font:inherit;border-radius:9px;border:1px solid #cbdede;padding:10px 14px}
+button{cursor:pointer;background:#086e65;color:white}
+#prompts button{background:#f2faf9;color:#076559;font-size:13px;padding:6px 11px;margin:0 5px 4px 0}
+button:hover{filter:brightness(.94)}
+form{display:flex;gap:10px}input{flex:1;min-width:0}
+p{line-height:1.6;white-space:pre-line}
+@media(max-width:800px){section{grid-template-columns:1fr 1fr}.reports{display:block}article{padding:13px}.reports article{margin-bottom:12px}section strong{font-size:19px}header span{display:none}td,th{font-size:12px}}
